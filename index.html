@@ -1,32 +1,60 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <title>Rebase Interactive</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-      html { font-family: sans-serif; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
-      body { margin: 0; }
-      footer, header { display: block; }
-      a { background-color: transparent; -webkit-text-decoration-skip: objects; }
-      a:active, a:hover { outline-width: 0; }
-      img { border-style: none; }
-
-      body, html { width:100%; height:100%; font-family: -apple-system-body,'Helvetice Neue',Arial,sans-serif; text-align: center;}
-      body { display:flex; flex-direction:column; }
-      header { flex:auto; display:flex; align-items:center; justify-content:space-around; }
-      img { width:50vw; height:50vh; }
-      footer { color: black; padding: 1rem; font-size:0.75rem; }
-      a { display:block; margin-bottom:0.5rem; color:#D0011B; text-decoration:none; }
-    </style>
+    <meta name="description" content="Rebase Interactive makes My Tour Hub, a website for organizations on tour, and StandCard, a clay shooting scorecard for iPhone.">
+    <link rel="canonical" href="https://www.rebaseinteractive.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.rebaseinteractive.com/">
+    <meta property="og:title" content="Rebase Interactive">
+    <meta property="og:description" content="The makers of My Tour Hub and StandCard.">
+    <meta property="og:image" content="https://www.rebaseinteractive.com/assets/share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" href="assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header>
-      <img src="logo.svg" alt="Rebase Interactive">
+      <picture>
+        <source srcset="logo-on-dark.svg" media="(prefers-color-scheme: dark)">
+        <img class="logo" src="logo.svg" alt="Rebase Interactive" width="776" height="106">
+      </picture>
+      <h1>Software for the road and the range.</h1>
     </header>
+
+    <main>
+      <section class="project tourhub" aria-labelledby="tourhub">
+        <div class="copy">
+          <h2 id="tourhub"><img src="assets/mytourhub-icon.svg" alt="" width="56" height="56">My Tour Hub</h2>
+          <p>A website for your organization’s tour. Members, staff, families and fans can all see where the group is, what’s happening today and what comes next.</p>
+          <p class="links"><a class="button" href="https://mytourhub.com">Visit mytourhub.com</a></p>
+        </div>
+        <img class="art" src="assets/mytourhub-art.svg" alt="" width="1024" height="260">
+      </section>
+
+      <section class="project standcard" aria-labelledby="standcard">
+        <div class="copy">
+          <h2 id="standcard"><img src="assets/standcard-icon.webp" alt="" width="56" height="56">StandCard</h2>
+          <p>The scorecard for clay shooters. Score trap, skeet, sporting clays and 5-stand for the whole squad on your iPhone, even with no signal.</p>
+          <p class="links">
+            <a class="button" href="https://standcard.app">Visit standcard.app</a>
+            <a href="https://apps.apple.com/app/standcard-clay-scorekeeper/id6781103734">Get it on the App Store</a>
+          </p>
+        </div>
+        <div class="art"><img src="assets/standcard-phone.webp" alt="Scoring a sporting clays round in StandCard on an iPhone" width="675" height="1380"></div>
+      </section>
+    </main>
+
     <footer>
       <a href="mailto:hello@rebaseinteractive.com">hello@rebaseinteractive.com</a>
-      &copy; 2023 Rebase Interactive, LLC. All rights reserved.
+      <span>&copy; Rebase Interactive, LLC</span>
     </footer>
   </body>
 </html>
